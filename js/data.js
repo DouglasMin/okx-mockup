@@ -37,7 +37,7 @@ window.DATA = {
   // Opening balances per account, in coin units.
   balances: {
     funding: { BTC: 0, USDT: 0 },
-    trading: { BTC: 0.0485, USDT: 0.00000097 },
+    trading: { BTC: 0.0545, USDT: 0.00000097 },
     earn: { BTC: 0, USDT: 0 }
   },
 
