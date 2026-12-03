@@ -1,6 +1,6 @@
 # OKX demo app
 
-A responsive, iOS-style web app modelled on the OKX mobile app (dark mode). It's built with plain HTML, CSS and JavaScript, with no build step and no dependencies. The opening balance is **0.0435 BTC**.
+A responsive, iOS-style web app modelled on the OKX mobile app (dark mode). It's built with plain HTML, CSS and JavaScript, with no build step and no dependencies. The opening balance is **0.0485 BTC**.
 
 Open `index.html`, or serve the folder (`python3 -m http.server`) and visit http://localhost:8000. On an iPhone, open it in Safari. It fills the screen and respects the notch and home indicator. If you add it to the Home Screen, it opens full screen without the browser bars.
 
@@ -21,7 +21,7 @@ iOS behaviours: pages push and pop with the iOS animation, you can swipe back fr
 ## Data
 
 - **Prices:** on load the app tries OKX's public ticker API for live prices. If the browser blocks it, prices move on a built-in simulation instead.
-- **Balances** start at 0.0435 BTC (`0.04350143` BTC and `0.00000097` USDT in the Trading account). Trades, transfers and Earn subscriptions change them while the page is open, and a reload resets them. Change the starting amounts in `js/data.js` under `balances`.
+- **Balances** start at 0.0485 BTC (`0.0485` BTC and `0.00000097` USDT in the Trading account). Trades, transfers and Earn subscriptions change them while the page is open, and a reload resets them. Change the starting amounts in `js/data.js` under `balances`.
 - **Preferences** (hidden balances, display currency, favorites) are saved in the browser.
 - **Not included:** sign-in, deposit addresses and withdrawal submission. The Deposit and Withdraw buttons only go as far as picking a coin.
 
