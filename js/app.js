@@ -240,7 +240,7 @@
 
   function balBlock(extra, assets) {
     return '<div class="bal ' + extra + '">' +
-      '<div class="bal-label"><span>Est total value</span><button class="tap" data-act="hide" data-b="eye">' + I.eye(S.hide) + '</button></div>' +
+      '<div class="bal-label"><span>Est total value</span><button class="tap" data-act="hide" data-b="eye">' + I.eye(S.hide) + '</button><span class="demo-tag">DEMO</span></div>' +
       '<div class="bal-amt"><span class="big" data-b="total">' + totalHTML() + '</span>' +
       '<button class="unit tap" data-act="ccy"><span data-b="unit">' + S.ccy + '</span>' + I.caret() + '</button></div>' +
       '<div class="bal-pnl"><span class="lab">1Y PnL</span><span class="val num" data-b="pnl">' + pnlHTML() + '</span>' + (assets ? I.chevR(1.7) : '') + '</div>' +

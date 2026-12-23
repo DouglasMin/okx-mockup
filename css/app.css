@@ -199,6 +199,7 @@ svg { display: block; flex: none; }
 .bal { position: relative; padding: 0 var(--g); }
 .bal-label { height: 16px; display: flex; align-items: center; gap: 8px; color: var(--grey); font-size: 13.4px; }
 .bal-label svg { color: var(--grey); }
+.demo-tag { height: 18px; padding: 0 6px; border-radius: 4px; background: rgba(202, 253, 92, .14); color: var(--lime); font-size: 10px; font-weight: 700; letter-spacing: .6px; line-height: 18px; }
 .bal-amt { display: flex; align-items: baseline; margin-top: 8px; line-height: 32px; }
 .bal-amt .big { font-size: 31px; font-weight: 700; letter-spacing: -.9px; font-feature-settings: "tnum"; }
 .bal-amt .unit { font-size: 15px; font-weight: 500; margin-left: 7px; display: inline-flex; align-items: center; gap: 6px; }
